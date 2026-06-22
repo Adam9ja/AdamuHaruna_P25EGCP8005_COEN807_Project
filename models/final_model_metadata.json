@@ -1,0 +1,10 @@
+{
+    "Final Model": "Optimized Logistic Regression",
+    "Selected Threshold": 0.6,
+    "Accuracy": 0.7748556487634819,
+    "Precision": 0.36556871653415546,
+    "Recall": 0.641971790853398,
+    "F1-Score": 0.46585681054536054,
+    "ROC-AUC": 0.8105786179769487,
+    "Purpose": "Early diabetes risk screening support, not standalone clinical diagnosis"
+}

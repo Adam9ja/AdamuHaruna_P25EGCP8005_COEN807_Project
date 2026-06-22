@@ -1,0 +1,24 @@
+Final Selected Model: Optimized Logistic Regression
+Selected Threshold: 0.60
+
+Final Model Results
+===================
+                        Model  Selected Threshold  Accuracy  Precision   Recall  F1-Score  ROC-AUC
+Optimized Logistic Regression                 0.6  0.774856   0.365569 0.641972  0.465857 0.810579
+
+Confusion Matrix
+================
+                     Predicted Non-Diabetic  Predicted Diabetic
+Actual Non-Diabetic                   31056                7820
+Actual Diabetic                        2513                4506
+
+Classification Report
+=====================
+              precision    recall  f1-score   support
+
+Non-Diabetic       0.93      0.80      0.86     38876
+    Diabetic       0.37      0.64      0.47      7019
+
+    accuracy                           0.77     45895
+   macro avg       0.65      0.72      0.66     45895
+weighted avg       0.84      0.77      0.80     45895

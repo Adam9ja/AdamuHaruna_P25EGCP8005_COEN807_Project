@@ -1,0 +1,114 @@
+
+COEN807 PROJECT ARTIFACT LOG
+============================
+
+Project Folder:
+AdamuHaruna_P25EGCP8005_COEN807_Project
+
+PROJECT TITLE:
+Interpretable Machine Learning for Early Diabetes Risk Prediction Using CDC Health Indicators
+
+DATA FILES
+----------
+1. Cleaned dataset:
+data/cleaned_diabetes_dataset.csv
+
+MODEL FILES
+-----------
+1. Final trained model:
+models/final_optimized_logistic_regression_model.pkl
+
+2. Final model metadata:
+models/final_model_metadata.json
+
+DOCUMENTATION FILES
+-------------------
+1. README:
+README.md
+
+2. Requirements:
+requirements.txt
+
+RESULT TABLES
+-------------
+1. Baseline Logistic Regression results:
+outputs/baseline_logistic_regression_results.csv
+
+2. Model comparison results:
+outputs/model_comparison_results.csv
+
+3. Threshold optimization table:
+outputs/threshold_optimization_logistic_regression.csv
+
+4. Final optimized model results:
+outputs/final_optimized_model_results.csv
+
+5. Final confusion matrix values:
+outputs/final_confusion_matrix_values.csv
+
+6. Final master model comparison:
+outputs/final_master_model_comparison.csv
+
+7. SMOTE Logistic Regression results:
+outputs/smote_logistic_regression_results.csv
+
+8. SMOTE confusion matrix values:
+outputs/smote_confusion_matrix_values.csv
+
+REPORT AND PRESENTATION FIGURES
+-------------------------------
+1. Class distribution plot:
+outputs/class_distribution_after_cleaning.png
+
+2. Target correlation plot:
+outputs/target_correlation_plot.png
+
+3. Threshold optimization plot:
+outputs/threshold_optimization_plot.png
+
+4. Final model comparison plot:
+outputs/final_model_comparison_f1_score.png
+
+5. Final confusion matrix plot:
+outputs/final_confusion_matrix_plot.png
+
+6. Final ROC curve:
+outputs/final_roc_curve.png
+
+7. Final Precision-Recall curve:
+outputs/final_precision_recall_curve.png
+
+8. Final feature importance plot:
+outputs/final_feature_importance_plot.png
+
+9. Signed Logistic Regression coefficient plot:
+outputs/signed_logistic_regression_coefficients.png
+
+TEXT REPORT OUTPUTS
+-------------------
+1. Final classification report:
+outputs/final_classification_report.txt
+
+2. SMOTE classification report:
+outputs/smote_classification_report.txt
+
+FINAL SELECTED MODEL
+--------------------
+Model: Optimized Logistic Regression
+Threshold: 0.60
+Accuracy: 0.774856
+Precision: 0.365569
+Recall: 0.641972
+F1-Score: 0.465857
+ROC-AUC: 0.810579
+
+MODEL INTERPRETATION
+--------------------
+The model is suitable as an early diabetes risk screening support tool, not as a standalone diagnostic system.
+
+NEXT DELIVERABLES TO COMPLETE
+-----------------------------
+1. Technical Report PDF
+2. Presentation Slides PPT
+3. GitHub repository upload
+4. Google Drive folder sharing link

@@ -1,0 +1,34 @@
+
+PROJECT ARTIFACT LOG
+====================
+
+Saved Outputs for Report and Presentation
+
+1. Cleaned Dataset
+- /content/drive/MyDrive/AdamuHaruna_P25EGCP8005_COEN807_Project/data/cleaned_diabetes_dataset.csv
+
+2. Class Distribution Plot
+- /content/drive/MyDrive/AdamuHaruna_P25EGCP8005_COEN807_Project/outputs/class_distribution_after_cleaning.png
+
+3. Feature Correlation Table
+- /content/drive/MyDrive/AdamuHaruna_P25EGCP8005_COEN807_Project/outputs/target_correlation.csv
+
+4. Feature Correlation Plot
+- /content/drive/MyDrive/AdamuHaruna_P25EGCP8005_COEN807_Project/outputs/target_correlation_plot.png
+
+5. Logistic Regression Baseline Results
+- /content/drive/MyDrive/AdamuHaruna_P25EGCP8005_COEN807_Project/outputs/baseline_logistic_regression_results.csv
+
+6. Model Comparison Results
+- /content/drive/MyDrive/AdamuHaruna_P25EGCP8005_COEN807_Project/outputs/model_comparison_results.csv
+
+7. Threshold Optimization Table
+- /content/drive/MyDrive/AdamuHaruna_P25EGCP8005_COEN807_Project/outputs/threshold_optimization_logistic_regression.csv
+
+8. Threshold Optimization Plot
+- /content/drive/MyDrive/AdamuHaruna_P25EGCP8005_COEN807_Project/outputs/threshold_optimization_plot.png
+
+These outputs will be used later in:
+- Technical Report
+- Presentation Slides
+- Project Artifacts Folder

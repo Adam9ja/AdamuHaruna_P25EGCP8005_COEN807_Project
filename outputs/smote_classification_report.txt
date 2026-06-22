@@ -1,0 +1,22 @@
+SMOTE + Logistic Regression Results
+===================================
+
+                      Model  Accuracy  Precision   Recall  F1-Score  ROC-AUC
+SMOTE + Logistic Regression  0.715328   0.318656 0.756803  0.448478  0.80977
+
+Confusion Matrix
+================
+                     Predicted Non-Diabetic  Predicted Diabetic
+Actual Non-Diabetic                   27518               11358
+Actual Diabetic                        1707                5312
+
+Classification Report
+=====================
+              precision    recall  f1-score   support
+
+Non-Diabetic       0.94      0.71      0.81     38876
+    Diabetic       0.32      0.76      0.45      7019
+
+    accuracy                           0.72     45895
+   macro avg       0.63      0.73      0.63     45895
+weighted avg       0.85      0.72      0.75     45895
